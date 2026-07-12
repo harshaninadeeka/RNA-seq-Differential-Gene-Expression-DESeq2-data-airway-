@@ -51,4 +51,13 @@ Visualize results
 # Heat map
 <img width="655" height="515" alt="Heat map" src="https://github.com/user-attachments/assets/9a016f7f-7277-41f1-8170-4d26109213d4" />
 
+In this project, I analyzed the study “RNA-Seq Transcriptome Profiling Identifies CRISPLD2 as a Glucocorticoid Responsive Gene that Modulates Cytokine Function in Airway Smooth Muscle Cells” (Himes et al., 2014), which investigated transcriptional changes following dexamethasone treatment in human airway smooth muscle cells.
 
+The original study identified 316 differentially expressed genes (DEGs) using the Cufflinks/Cuffdiff pipeline. I reanalyzed the dataset using a modern count-based edgeR workflow, applying a Negative Binomial GLM with the Quasi-Likelihood F-test (glmQLFTest).
+
+Using stringent filtering criteria (FDR < 0.05 and |log2FC| > 1.5), my analysis identified 310 significant DEGs, showing strong agreement with the published findings despite using a different statistical approach.
+
+I also generated a volcano plot to visualize genome-wide expression changes, highlighting genes based on both:
+ Grey Dots (NS - Non-Significant): These genes lie below the horizontal threshold line. Their changes are not statistically reliable, regardless of how far left or right they are.
+ Blue Dots : These genes pass the statistical significance threshold (above the horizontal line), but their actual expression changes are quite small (they fall between the two vertical lines).
+ Red Dots : These are biologically interesting genes. They pass both thresholds: they are highly statistically significant (high up) and have a large change in expression (far to the left or right).
