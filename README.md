@@ -1,4 +1,4 @@
-# RNA-seq-Differential-Gene-Expression-DESeq2-data-airway-
+# RNA-seq-Differential-Gene-Expression-DESeq2-data-airway
 This project demonstrates an RNA-seq differential gene expression analysis using the Bioconductor DESeq2 package.  The airway dataset was used to identify genes that are differentially expressed between dexamethasone-treated and untreated airway smooth muscle cells.
 # Packages used (DESeq2, airway, edgeR,tidyverse, dplyr, ggplot2,GEOquery, pheatmap)
 # WorkflowLoad
@@ -57,7 +57,11 @@ The original study identified 316 differentially expressed genes (DEGs) using th
 
 Using stringent filtering criteria (FDR < 0.05 and |log2FC| > 1.5), my analysis identified 310 significant DEGs, showing strong agreement with the published findings despite using a different statistical approach.
 
-I also generated a volcano plot to visualize genome-wide expression changes, highlighting genes based on both:
+I generated a volcano plot to visualize genome-wide expression changes, highlighting genes based on both:
  Grey Dots (NS - Non-Significant): These genes lie below the horizontal threshold line. Their changes are not statistically reliable, regardless of how far left or right they are.
  Blue Dots : These genes pass the statistical significance threshold (above the horizontal line), but their actual expression changes are quite small (they fall between the two vertical lines).
  Red Dots : These are biologically interesting genes. They pass both thresholds: they are highly statistically significant (high up) and have a large change in expression (far to the left or right).
+
+MA Plot-While the Volcano plot focuses heavily on significance vs. fold-change, the MA plot helps to see the relationship between a gene's expression change and its overall abundance (how highly expressed it is).Black Dots (NotSig): These genes show no statistically significant difference between the treated and untreated states. They form the dense horizontal cloud centered around 0.
+Red Dots (Up): These genes are significantly up-regulated due to the treatment.Blue Dots (Down): These genes are significantly down-regulated due to the treatment.The red and blue dots that are further to the right (higher CPM) are often the most robust biological targets because they are highly expressed and significantly changed, making them easier to validate experimentally.
+ 
