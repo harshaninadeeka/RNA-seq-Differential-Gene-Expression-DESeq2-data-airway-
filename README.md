@@ -34,29 +34,6 @@ Visualize results
 • Heatmap
 
 
-RNA-seq-Differential-Gene-Expression/
-│
-├── README.md
-├── data/
-│   ├── sample_info.csv
-│   └── counts_data.csv
-│
-├── scripts/
-│   ├── R script
-│
-├── results/
-│   ├── DEGs.csv
-│   ├── MA_plot.png
-│   ├── Volcano_plot.png
-│   ├── PCA_plot.png
-│   ├── Heatmap.png
-│   └── Differential_Gene_Expression_Report.pdf
-│
-└── figures/
-    └── workflow.png
-
-
-
 
 
 
@@ -68,4 +45,10 @@ RNA-seq-Differential-Gene-Expression/
 # Volcano Plot
 <img width="2400" height="2100" alt="volcano_plot" src="https://github.com/user-attachments/assets/3223327b-d9c3-48a0-86ca-50b725facfa5" />
 
+# PCA
+<img width="630" height="502" alt="PCA plot" src="https://github.com/user-attachments/assets/9e38738c-5fa4-4ef2-a8e1-0dae67fa9f85" />
+
 # Heat map
+<img width="655" height="515" alt="Heat map" src="https://github.com/user-attachments/assets/9a016f7f-7277-41f1-8170-4d26109213d4" />
+
+
